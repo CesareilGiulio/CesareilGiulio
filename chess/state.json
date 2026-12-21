@@ -1,15 +1,17 @@
 {
-  "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
   "moves": [
     "e2e4",
-    "e7e5"
+    "e7e5",
+    "g1f3",
+    "b8c6"
   ],
-  "last": "e7e5",
+  "last": "b8c6",
   "games": 0,
   "acies_wins": 0,
   "human_wins": 0,
   "draws": 0,
   "players": {
-    "CesareilGiulio": 1
+    "CesareilGiulio": 2
   }
 }
