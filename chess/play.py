@@ -41,7 +41,7 @@ def save(s):
 
 def issue_link(title):
     return (f"https://github.com/{REPO}/issues/new?title={quote(title)}"
-            f"&body={quote('Just press Submit, Acies will reply in about a minute.')}")
+            f"&body={quote('Just press Create, Acies will reply in about a minute.')}")
 
 
 def board_md(board, last):
@@ -77,7 +77,7 @@ def moves_md(board):
 def render(s, note=""):
     board = chess.Board(s["fen"])
     parts = ["You play **White**. **Acies**, my chess engine, plays Black.",
-             "Pick a move, press *Submit* on the issue that opens, and Acies replies in about a minute."]
+             "Pick a move, press *Create* on the issue that opens, and Acies replies in about a minute."]
     if note:
         parts.append(f"> {note}")
     parts.append(board_md(board, s["last"]))
